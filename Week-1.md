@@ -1,1 +1,1 @@
-![test](https://drive.google.com/file/d/16i8vOTO9go2NG8Ep1go4rMqCPvwGoYbd/view?usp=sharing)All of my research from week 1 of Project Tech.
+All of my research from week 1 of Project Tech.
