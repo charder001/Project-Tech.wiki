@@ -6,6 +6,8 @@ Here i'll gather some basic thoughts regarding the MotoMatch app.
 
 * Tinder - One of the biggest (if not the biggest) dating app on the appstore: https://tinder.com/?lang=nl
 
+* Happn - Realtime location based, drains battery quickly and might creep some people out though: https://www.happn.com/en/
+
 ## 2. User intentions
 ### What intentions do the users have? What are they looking for?
 
