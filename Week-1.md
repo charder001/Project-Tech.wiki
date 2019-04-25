@@ -8,6 +8,8 @@ Here i'll gather some basic thoughts regarding the MotoMatch app.
 
 * Happn - Realtime location based, drains battery quickly and might creep some people out though: https://www.happn.com/en/
 
+* Lexa - Biggest datingsite in the Netherlands: https://www.lexa.nl
+
 ## 2. User intentions
 ### What intentions do the users have? What are they looking for?
 
