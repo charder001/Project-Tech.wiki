@@ -1,5 +1,7 @@
 # All of my research from week 1 of Project Tech.
 
+## Here i'll gather some basic thoughts regarding the MotoMatch app.
+
 ## 1. Competitor analysis
 ### How does the competition handle things?
 
