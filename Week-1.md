@@ -83,7 +83,6 @@
 ## 6. User journeys
 ### Who, what, when, where, why?
 
-
 ## 7. Moodboard
 
 ## 8. Design Specification
