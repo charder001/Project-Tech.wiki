@@ -23,17 +23,17 @@
 ## 3. User search
 ### What is the user searching for?
 
-Man looking for woman
+* Man looking for woman
 
-Man looking for man
+* Man looking for man
 
-Woman looking for man
+* Woman looking for man
 
-Woman looking for woman
+* Woman looking for woman
 
-Looking for someone with a specific motorcycle brand
+* Looking for someone with a specific motorcycle brand
 
-Looking for someone with the same amount of experience
+* Looking for someone with the same amount of experience/pace riding a bike
 
 ## 4. User actions
 ### What actions should the user be able to take?
