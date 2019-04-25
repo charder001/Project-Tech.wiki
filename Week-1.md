@@ -2,6 +2,8 @@
 
 ## 1. Competitor analysis
 
+Tinder - One of the biggest (if not the biggest) dating app on the appstore: https://tinder.com/?lang=nl
+
 ## 2. User intentions
 
 ## 3. User search
