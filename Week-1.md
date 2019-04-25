@@ -6,11 +6,64 @@ Tinder - One of the biggest (if not the biggest) dating app on the appstore: htt
 
 ## 2. User intentions
 
+Looking for a ride
+
+Looking for a relationship
+
+Looking to share a lifestyle
+
+Looking for someone with the same passion
+
+Looking for data to market
+
+Looking for a market analysis
+
 ## 3. User search
+
+Man looking for woman
+
+Man looking for man
+
+Woman looking for man
+
+Woman looking for woman
+
+Looking for someone with a specific motorcycle brand
+
+Looking for someone with the same amount of experience
 
 ## 4. User actions
 
+Register
+
+Login
+
+Make profile
+
+Add routes
+
+Add/remove pictures
+
+Add favourite route
+
+View other users
+
+Match with other users
+
+Delete matches
+
+Report matches
+
+Send/receive messages
+
+Send/receive images
+
+Sharing routes(gpx/google maps)
+
+
 ## 5. Playful user interactions
+
+
 
 ## 6. User journeys
 
