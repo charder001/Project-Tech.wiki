@@ -9,4 +9,4 @@ During the coming weeks i will post updates regarding the project with all of my
 
 Thanks for the interest in my project!
 
-/- Rick
+ - Rick
