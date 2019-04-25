@@ -1,17 +1,17 @@
 # All of my research from week 1 of Project Tech.
 
-## Competitor analysis
+1. ## Competitor analysis
 
-## User intentions
+1. ## User intentions
 
-## User search
+1. ## User search
 
-## User actions
+1. ## User actions
 
-## Playful user interactions
+1. ## Playful user interactions
 
-## User journeys
+1. ## User journeys
 
-## Moodboard
+1. ## Moodboard
 
-## Design Specification
+1. ## Design Specification
