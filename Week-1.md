@@ -21,6 +21,7 @@
 * Looking for a market analysis
 
 ## 3. User search
+### What is the user searching for?
 
 Man looking for woman
 
