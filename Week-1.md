@@ -82,6 +82,11 @@
 
 ## 6. User journeys
 ### Who, what, when, where, why?
+* Bikers, on their phone, at home looking for someone to ride with
+
+* Bikers, on their phone, out on the road, looking for people in the area to meet up with
+
+* Non-bikers who want to date a biker or experience being a passenger, on their phone, at home
 
 ## 7. Moodboard
 
