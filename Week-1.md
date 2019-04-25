@@ -66,10 +66,23 @@ Looking for someone with the same amount of experience
 
 
 ## 5. Playful user interactions
+### What are some playful ways to get the users to interact with eachother?
 
+* Planning a route together
 
+* Being able to plan a group date/ride
+
+* Playing a minigame
+
+* Liking other users
+
+* Guessing eachothers dream bike
+
+* Making a hypothetical 3 bike dream garage
 
 ## 6. User journeys
+### Who, what, when, where, why?
+
 
 ## 7. Moodboard
 
