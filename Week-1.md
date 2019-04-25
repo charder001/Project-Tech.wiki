@@ -1,22 +1,24 @@
 # All of my research from week 1 of Project Tech.
 
 ## 1. Competitor analysis
+### How does the competition handle things?
 
-Tinder - One of the biggest (if not the biggest) dating app on the appstore: https://tinder.com/?lang=nl
+* Tinder - One of the biggest (if not the biggest) dating app on the appstore: https://tinder.com/?lang=nl
 
 ## 2. User intentions
+### What intentions do the users have? What are they looking for?
 
-Looking for a ride
+* Looking for a ride
 
-Looking for a relationship
+* Looking for a relationship
 
-Looking to share a lifestyle
+* Looking to share a lifestyle
 
-Looking for someone with the same passion
+* Looking for someone with the same passion
 
-Looking for data to market
+* Looking for data to market
 
-Looking for a market analysis
+* Looking for a market analysis
 
 ## 3. User search
 
@@ -33,32 +35,33 @@ Looking for someone with a specific motorcycle brand
 Looking for someone with the same amount of experience
 
 ## 4. User actions
+### What actions should the user be able to take?
 
-Register
+* Register
 
-Login
+* Login
 
-Make profile
+* Make profile
 
-Add routes
+* Add routes
 
-Add/remove pictures
+* Add/remove pictures
 
-Add favourite route
+* Add favourite route
 
-View other users
+* View other users
 
-Match with other users
+* Match with other users
 
-Delete matches
+* Delete matches
 
-Report matches
+* Report matches
 
-Send/receive messages
+* Send/receive messages
 
-Send/receive images
+* Send/receive images
 
-Sharing routes(gpx/google maps)
+* Sharing routes(gpx/google maps)
 
 
 ## 5. Playful user interactions
