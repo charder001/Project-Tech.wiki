@@ -15,4 +15,11 @@ Helmets, clothes, gender, type of bike, color of bike.
 With JavaScript the form could be translated to an avatar, a bit like a bitmoji from snapchat.
 These avatars could be shown on the profile page or, if the app were to really get made, the "nearby users" map.
 
-This is a good example of progressive enhancement because the feature still works without JavaScript, but gets better (enhanced) with 
+This is a good example of progressive enhancement because the feature still works without JavaScript, but gets better (enhanced) with it.
+
+## Anyway...
+
+# Week 2
+
+## Sitemap
+![sitemap](https://user-images.githubusercontent.com/43436118/57947653-c59dbd00-78df-11e9-97fb-90b561baa0d4.png)
