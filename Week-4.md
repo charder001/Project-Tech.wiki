@@ -8,3 +8,14 @@ For this list i will be using the [MoSCoW method](https://en.wikipedia.org/wiki/
 **Job story**
 
 “When i have created my profile, i want to be able to customize my avatar, so i have my own identity.”
+
+**MoSCoW**
+
+**Must have**
+
+**Should have**
+
+**Could have**
+
+**Won't have**
+
