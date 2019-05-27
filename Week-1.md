@@ -103,6 +103,8 @@ Being able to see who's riding in your area, what type of bike they have and wha
 
 ## 8. Persona
 
+A persona is used to emphatize with the user and keeping the main target audience for your project in check. Persona's should never be based on assumptions, they should be based on research and facts in order to best represent the target demographic.
+
 ### Amanda
 ![amanda](https://user-images.githubusercontent.com/43436118/58414034-82c7ac00-807a-11e9-8bd1-e18380b4578b.jpg)
 
