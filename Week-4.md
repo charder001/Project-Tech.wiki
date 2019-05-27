@@ -48,9 +48,9 @@ A map overview showing all avatars and their locations, for the same reasons as 
 This week i was also tasked with comparing and choosing linters for my code editor (vsCode).
 
 **What are linters?**
-Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs.
+Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. [Wikipedia](https://en.wikipedia.org/wiki/Lint_(software))
 
-[Wikipedia](https://en.wikipedia.org/wiki/Lint_(software))
+
 
 Here are some of the linters i've done research on and chosen.
 
