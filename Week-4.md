@@ -12,6 +12,17 @@ For this list i will be using the [MoSCoW method](https://en.wikipedia.org/wiki/
 **MoSCoW**
 
 **Must have**
+A form in which you can fill out the required information, this includes
+
+* Gender
+* Category of motorcycle
+* Brand of motorcycle
+* Make of motorcycle
+* Color of motorcycle
+* Experience
+* Riding style
+* Riding pace
+
 
 **Should have**
 
