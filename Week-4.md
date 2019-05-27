@@ -51,7 +51,4 @@ This week i was also tasked with comparing and choosing linters for my code edit
 Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. [Wikipedia](https://en.wikipedia.org/wiki/Lint_(software))
 
 
-
-Here are some of the linters i've done research on and chosen.
-
-**ESLint**
+[This](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49) codeburst post helped me get an overview of what linting tools are out there and what some of the pro's and con's are. Personally i tend to choose the most popular plugin that has the most support, since this pretty much guarantees the plugin will stay relevant and up-to-date.
