@@ -10,6 +10,10 @@ Here i'll gather some basic thoughts regarding the MotoMatch app.
 
 * Lexa - Biggest datingsite in the Netherlands: https://www.lexa.nl
 
+I haven't been able to find many other dating apps like Happn. Since i'm looking for riders to connect to eachother and share their favourite routes, it's important to be able to share eachothers location. That's why i think my app fills a nice niché.
+
+Being able to see who's riding in your area, what type of bike they have and what kind of rider they're looking for is something that doesn't yet exist on the market. I can tell from personal experience (Working in a moto shop for 3 years) and meeting lots of other bikers that this app will be of value to a lot of people.
+
 ## 2. User intentions
 ### What intentions do the users have? What are they looking for?
 
