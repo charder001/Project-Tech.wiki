@@ -81,6 +81,8 @@ Being able to see who's riding in your area, what type of bike they have and wha
 
 * Being able to plan a group date/ride
 
+* Being able to customize an avatar
+
 * Playing a minigame
 
 * Liking other users
