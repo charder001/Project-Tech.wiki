@@ -55,3 +55,22 @@ Lint, or a linter, is a tool that analyzes source code to flag programming error
 
 
 I personally chose ESLint since it has lots of support, a huge amount of downloads, has complete ES6 support, is completely configurable and is easy enough to understand.
+
+# VSCode extensions
+
+I've also gathered a useful selection of extensions for VSCode.
+Here's a list of them
+
+Beautify - easily make your code more legible
+
+Color highlight - Highlights web colors in the editor
+
+Color Picker - Helper with GUI to generate color codes
+
+Darcula Theme - Makes the interface more pleasing
+
+ESLint - Linter as discussed above
+
+HTML Boilerplate - Easily accesible boilerplate for html
+
+Power Mode - Makes your keystrokes that much more satisfying :blush:
