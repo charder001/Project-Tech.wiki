@@ -99,6 +99,8 @@ Being able to see who's riding in your area, what type of bike they have and wha
 
 ## 7. Moodboard
 
+A moodboard is generally a collection of images and illustrations in order to convey the look and feel of the target demograpgic, the context of the product and the chosen art direction.
+
 ![Moodboard](https://user-images.githubusercontent.com/43436118/56766902-d3619600-67aa-11e9-985f-ed4c4b182fef.png)
 
 ## 8. Persona
