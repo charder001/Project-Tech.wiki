@@ -42,3 +42,16 @@ A way to share your avatar via social media
 Playable mini-games using the avatar, this is too complex for this project, but would be a cool idea for future iterations.
 
 A map overview showing all avatars and their locations, for the same reasons as stated for the mini-games.
+
+# Linters
+
+This week i was also tasked with comparing and choosing linters for my code editor (vsCode).
+
+**What are linters?**
+Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs.
+
+[Wikipedia](https://en.wikipedia.org/wiki/Lint_(software))
+
+Here are some of the linters i've done research on and chosen.
+
+**ESLint**
