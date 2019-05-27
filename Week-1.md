@@ -6,7 +6,7 @@ Here i'll gather some basic thoughts regarding the MotoMatch app.
 
 * Tinder - One of the biggest (if not the biggest) dating app on the appstore: https://tinder.com/?lang=nl
 
-* Happn - Realtime location based, drains battery quickly and might creep some people out though: https://www.happn.com/en/
+* Happn - Realtime location based, drains battery quickly and might creep some people out though: https://www.happn.com/
 
 * Lexa - Biggest datingsite in the Netherlands: https://www.lexa.nl
 
@@ -96,5 +96,3 @@ Here i'll gather some basic thoughts regarding the MotoMatch app.
 ## 7. Moodboard
 
 ![Moodboard](https://user-images.githubusercontent.com/43436118/56766902-d3619600-67aa-11e9-985f-ed4c4b182fef.png)
-
-## 8. Design Specification
