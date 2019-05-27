@@ -107,5 +107,9 @@ Being able to see who's riding in your area, what type of bike they have and wha
 ![amanda](https://user-images.githubusercontent.com/43436118/58414034-82c7ac00-807a-11e9-8bd1-e18380b4578b.jpg)
 
 22 Years old
+
 Single
+
 New to riding motorcycles
+
+No friends that ride
