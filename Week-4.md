@@ -1,5 +1,3 @@
-# Usability test
-
 # Requirements list
 This week i also had to break down my Job Story into specific small functionalities and make a requirements list.
 For this list i will be using the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method) to see which functionalities are must-haves and which ones are enhancements.
