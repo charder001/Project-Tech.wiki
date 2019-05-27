@@ -1,3 +1,21 @@
+# Usability test
+
+This week i also did a usability test. During this test the user had to complete certain tasks. During which they were asked to think out loud to gather feedback.
+
+These tasks included:
+
+* Change your profile image.
+
+* Find and open a conversation with a match.
+
+* Search for "Amanda" in your matches.
+
+**Test results**
+
+* Icon to change profile settings isn't clear enough because it gets cut off and needs a thicker border.
+
+* No affordances when on the matches screen. Needs either more styling or an extra visual element.
+
 # Requirements list
 This week i also had to break down my Job Story into specific small functionalities and make a requirements list.
 For this list i will be using the [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method) to see which functionalities are must-haves and which ones are enhancements.
