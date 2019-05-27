@@ -38,6 +38,7 @@ A way to share your avatar via social media
 
 
 **Won't have**
+
 Playable mini-games using the avatar, this is too complex for this project, but would be a cool idea for future iterations.
 
 A map overview showing all avatars and their locations, for the same reasons as stated for the mini-games.
