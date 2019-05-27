@@ -52,3 +52,6 @@ Lint, or a linter, is a tool that analyzes source code to flag programming error
 
 
 [This](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49) codeburst post helped me get an overview of what linting tools are out there and what some of the pro's and con's are. Personally i tend to choose the most popular plugin that has the most support, since this pretty much guarantees the plugin will stay relevant and up-to-date.
+
+
+I personally chose ESLint since it has lots of support, a huge amount of downloads, has complete ES6 support, is completely configurable and is easy enough to understand.
