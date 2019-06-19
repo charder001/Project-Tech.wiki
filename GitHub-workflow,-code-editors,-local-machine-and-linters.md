@@ -50,7 +50,7 @@ Cons
 - Limited documentation
 
 ESLINT
-Proe
+Pros
 + Completely configurable
 + Custom rules
 + ES6
