@@ -20,7 +20,7 @@ Git support. Being able to see incoming changes, resolve merge conflicts and hav
 
 Countless extensions and plug-ins. Wheter you want linters, color pickers or literal explosions when you type, VSCode's appstore-like extension browser seems to have you covered. Again, just like with git, having all of this functionality right there in the editor is a huge plus.
 
-Comparing this to the package control of Sublime, VSCode seems to have a much easier to use UI.
+Comparing this to the package control of Sublime, VSCode seems to have a much easier to use UI and a more foregiving learning curve when it comes to git for a newcomer while still retaining a large span of features and expandability.
 
 ### Local machine
 
