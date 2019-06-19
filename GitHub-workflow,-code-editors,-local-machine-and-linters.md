@@ -11,6 +11,9 @@ Furthermore, i will have a dev branch and a master branch. The master branch wil
 
 ### Code editor
 
+![vscode](https://user-images.githubusercontent.com/43436118/59795696-14be7f80-92dc-11e9-8555-84ba0d91a1f3.PNG)
+VsCode using dracula theme.
+
 ### Local machine
 
 ### Shell
