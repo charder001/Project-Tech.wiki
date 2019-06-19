@@ -27,7 +27,9 @@ Comparing this to the package control of Sublime, VSCode seems to have a much ea
 ![terminal](https://user-images.githubusercontent.com/43436118/59796921-cf4f8180-92de-11e9-8859-397a2dd8e47e.PNG)
 My local machine
 
+During this project, we were also asked to customize our local machine. Seeing as i use windows, i decided to use the standard Command Prompt, since i've used this (and the bash shell) before and it worked easily and to my liking. I decided to keep my terminal simple, with just the simple tweak of changing my text to green, mainly to look cooler. I also added some aliases to my bashrc file to make my life a little easier.
 
-### Shell
+![aliases](https://user-images.githubusercontent.com/43436118/59797559-3e79a580-92e0-11e9-9d08-a935719c7419.PNG)
+
 
 ### Linters
