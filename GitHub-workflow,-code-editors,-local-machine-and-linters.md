@@ -22,6 +22,8 @@ Countless extensions and plug-ins. Wheter you want linters, color pickers or lit
 
 Comparing this to the package control of Sublime, VSCode seems to have a much easier to use UI and a more foregiving learning curve when it comes to git for a newcomer while still retaining a large span of features and expandability.
 
+Another huge plus to VSCode is the fact that Sublime doesn't have an inbuilt terminal, which is a very nice feature.
+
 ### Local machine
 
 ![terminal](https://user-images.githubusercontent.com/43436118/59796921-cf4f8180-92de-11e9-8859-397a2dd8e47e.PNG)
@@ -34,4 +36,6 @@ Added aliases for comming things like git pull and git status.
 
 
 ### Linters
+What are linters? Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. Wikipedia
+
 After doing some research for this project and comparing different linters i decided to use ESLint.
