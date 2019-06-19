@@ -41,22 +41,31 @@ What are linters? Lint, or a linter, is a tool that analyzes source code to flag
 After doing some research for this project and comparing different linters, my choice came down to these few.
 
 JSLINT
+Pros
 + Pre configured
+
+Cons
 - Not user configurable
 - No custom rules
 - Limited documentation
 
 ESLINT
+Proe
 + Completely configurable
 + Custom rules
 + ES6
-+ Good documentation
++ Good documentation'
+
+Cons
 - Needs a bit of tinkering due to the extreme amount of configuration
 
 JSHINT
+Pros
 + Good community support
 + User configurable(enable/disable rules)
 + ES6 Support
+
+Cons
 - No custom rules
 
 Seeing all of these pro's and cons together, i came to the conclusion that ESLint seems to be the best fit. A good amount of community support and the abillity to configure all of your rules seems to be the most flexible solution, even if it takes some tinkering to get it set up.
