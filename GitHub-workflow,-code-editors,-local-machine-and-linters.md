@@ -36,6 +36,6 @@ Added aliases for comming things like git pull and git status.
 
 
 ### Linters
-What are linters? Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. Wikipedia
+What are linters? Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. During this project linters will mainly be used to keep the code conventions/style consistent across my team. Linters generally allow you to set-up custom rules, wheter you want to use single or double quotes, spaces or tabs, linters help you keep your code consistent.
 
 After doing some research for this project and comparing different linters i decided to use ESLint.
