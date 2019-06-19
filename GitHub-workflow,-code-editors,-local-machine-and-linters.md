@@ -38,4 +38,25 @@ Added aliases for comming things like git pull and git status.
 ### Linters
 What are linters? Lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs. During this project linters will mainly be used to keep the code conventions/style consistent across my team. Linters generally allow you to set-up custom rules, wheter you want to use single or double quotes, spaces or tabs, linters help you keep your code consistent.
 
-After doing some research for this project and comparing different linters i decided to use ESLint.
+After doing some research for this project and comparing different linters, my choice came down to these few.
+
+JSLINT
++ Pre configured
+- Not user configurable
+- No custom rules
+- Limited documentation
+
+ESLINT
++ Completely configurable
++ Custom rules
++ ES6
++ Good documentation
+- Needs a bit of tinkering due to the extreme amount of configuration
+
+JSHINT
++ Good community support
++ User configurable(enable/disable rules)
++ ES6 Support
+- No custom rules
+
+Seeing all of these pro's and cons together, i came to the conclusion that ESLint seems to be the best fit. A good amount of community support and the abillity to configure all of your rules seems to be the most flexible solution, even if it takes some tinkering to get it set up.
