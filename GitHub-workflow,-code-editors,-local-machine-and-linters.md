@@ -34,3 +34,4 @@ Added aliases for comming things like git pull and git status.
 
 
 ### Linters
+After doing some research for this project and comparing different linters i decided to use ESLint.
