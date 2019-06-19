@@ -14,6 +14,12 @@ Furthermore, i will have a dev branch and a master branch. The master branch wil
 ![vscode](https://user-images.githubusercontent.com/43436118/59795696-14be7f80-92dc-11e9-8555-84ba0d91a1f3.PNG)
 VsCode using dracula theme.
 
+After seeing my lecturer uses VScode i decided to give it a shot. Having not used anything but Sublime Text up until this point the feature-rich VScode was a welcome change. The reasons i prefer VSCode over Sublime:
+
+Git support. Being able to see incoming changes, resolve merge conflicts and having an easy-to-see overview of what files are up-to-date all in your editor helped me (a git noob) learn faster and be more productive.
+
+Countless extensions and plug-ins. Wheter you want linters, color pickers or literal explosions when you type, VSCode's appstore-like extension browser seems to have you covered. Again, just like with git, having all of this functionality right there in the editor is a huge plus.
+
 ### Local machine
 
 ### Shell
